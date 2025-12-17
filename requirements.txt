@@ -1,0 +1,8 @@
+Librerias_usadas:
+pandas
+numpy
+scikit-learn
+flask
+joblib
+pyarrow
+fastparquet
